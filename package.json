@@ -1,0 +1,21 @@
+{
+  "name": "moodspace-cli",
+  "version": "1.0.0",
+  "description": "A cozy CLI that generates and stores room mood ideas (palettes, lighting, vibes).",
+  "bin": {
+    "moodspace": "./dist/index.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["cli", "interior", "design", "typescript"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

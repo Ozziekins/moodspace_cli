@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "createdAt": "2025-11-04T08:56:26.095Z",
+    "name": "cozy",
+    "theme": "soft minimal",
+    "palette": [
+      "sage green",
+      "sand",
+      "ivory"
+    ],
+    "lighting": "natural sunlight",
+    "furniture": [
+      "coffee table",
+      "wooden chair"
+    ],
+    "accent": "soft blanket",
+    "vibe": "creative and focused"
+  }
+]
